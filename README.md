@@ -10,6 +10,28 @@ The project explores both First-Person (FPS) and Third-Person (TPS) gameplay per
 
 It focuses on building interconnected gameplay systems, including shooting mechanics, weapon switching, inventory management, and AI-driven enemy behavior.
 
+## Gameplay Preview
+
+<p align="center">
+  <img src="Screenshots/gameplay-demo.gif" width="85%" alt="MegaMecha gameplay demonstration" />
+</p>
+
+## Screenshots
+
+### First-Person & Third-Person
+
+<p align="center">
+  <img src="Screenshots/fps-view.png" width="48%" alt="First-person gameplay" />
+  <img src="Screenshots/tps-view.png" width="48%" alt="Third-person gameplay" />
+</p>
+
+### Combat & Inventory
+
+<p align="center">
+  <img src="Screenshots/combat-ai.png" width="48%" alt="Combat and enemy AI" />
+  <img src="Screenshots/inventory.png" width="48%" alt="Inventory and weapon selection" />
+</p>
+
 ## Features
 
 ### Player & Camera Systems
